@@ -1,0 +1,11 @@
+import random
+# Function to make a random password
+def make_password(length=8):
+    # Characters we want to use
+    characters = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*"
+    password = ""
+    for i in range(length):
+        password += random.choice(characters)
+    return password
+# Example usage
+print("Your password is:", make_password(10))
